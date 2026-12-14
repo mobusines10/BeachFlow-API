@@ -20,4 +20,5 @@ Computer Science graduate (Faculty of Computers & AI, 2026) building secure, wel
 - Docker & clean architecture
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/motexas10) · [Email](mailto: motexas10@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/motexas10) · 
+[Email](mailto: motexas10@gmail.com)
